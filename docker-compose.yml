@@ -1,0 +1,8 @@
+version: "3.8"
+
+services:
+  calibra-app:
+    build: .
+    container_name: calibra_container
+    ports:
+      - "8080:80"

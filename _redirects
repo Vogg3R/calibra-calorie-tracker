@@ -1,0 +1,2 @@
+# Temiz URL: /history → history.html (200 = rewrite, adres çubuğu /history kalır)
+/history   /history.html   200

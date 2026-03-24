@@ -1,0 +1,775 @@
+body.dark-mode {
+        background: linear-gradient(to bottom right, #0f172a, #134e4a 45%, #0f172a) !important;
+        color: #e2e8f0 !important;
+      }
+      body.dark-mode .site-header,
+      body.dark-mode .site-footer {
+        background-color: rgb(15 23 42 / 0.92) !important;
+        border-color: rgb(51 65 85) !important;
+        color: #e2e8f0;
+      }
+      body.dark-mode .site-header h1,
+      body.dark-mode .site-card h2 {
+        color: #6ee7b7 !important;
+      }
+      body.dark-mode .site-card {
+        background-color: rgb(30 41 59 / 0.95) !important;
+        border-color: rgb(51 65 85) !important;
+        box-shadow: 0 1px 3px rgb(0 0 0 / 0.35);
+      }
+      body.dark-mode .site-card .text-slate-600,
+      body.dark-mode .site-card .text-slate-500,
+      body.dark-mode #pdf-message {
+        color: #94a3b8 !important;
+      }
+      body.dark-mode .site-card label,
+      body.dark-mode .site-card .text-slate-700,
+      body.dark-mode .site-card .text-slate-800,
+      body.dark-mode table {
+        color: #e2e8f0 !important;
+      }
+      body.dark-mode #food-search-input,
+      body.dark-mode #amount-input,
+      body.dark-mode #record-name-input,
+      body.dark-mode #daily-goal-input {
+        background-color: rgb(15 23 42 / 0.9) !important;
+        border-color: rgb(71 85 105) !important;
+        color: #f1f5f9 !important;
+      }
+      body.dark-mode #food-search-input:focus,
+      body.dark-mode #amount-input:focus,
+      body.dark-mode #record-name-input:focus,
+      body.dark-mode #daily-goal-input:focus {
+        background-color: rgb(30 41 59) !important;
+        border-color: #34d399 !important;
+      }
+      body.dark-mode #food-options-list {
+        background-color: rgb(30 41 59) !important;
+        border-color: rgb(71 85 105) !important;
+      }
+      body.dark-mode #food-options-list li[role='option']:hover,
+      body.dark-mode #food-options-list li[role='option']:focus-visible {
+        background-color: #059669 !important;
+        color: #ffffff !important;
+      }
+      body.dark-mode #food-options-list li[role='option'][aria-selected='true'] {
+        background-color: #059669 !important;
+        color: #ffffff !important;
+      }
+      body.dark-mode table thead tr {
+        background-color: rgb(51 65 85 / 0.6) !important;
+        border-color: rgb(71 85 105) !important;
+      }
+      body.dark-mode table tbody tr {
+        border-color: rgb(51 65 85) !important;
+      }
+      body.dark-mode .overflow-x-auto.rounded-xl {
+        border-color: rgb(51 65 85) !important;
+      }
+      body.dark-mode #empty-hint {
+        background-color: rgb(51 65 85 / 0.35) !important;
+        color: #94a3b8 !important;
+      }
+      body.dark-mode #pdf-button {
+        background-color: rgb(6 78 59 / 0.5) !important;
+        border-color: rgb(52 211 153 / 0.4) !important;
+        color: #a7f3d0 !important;
+      }
+      body.dark-mode #pdf-button:hover {
+        background-color: rgb(6 78 59 / 0.7) !important;
+      }
+      body.dark-mode .header-toolbar button {
+        color: #94a3b8;
+      }
+      body.dark-mode .header-toolbar button:hover {
+        background-color: rgb(51 65 85 / 0.8) !important;
+        color: #e2e8f0;
+      }
+      body.dark-mode #linkedin-link {
+        color: #93c5fd !important;
+      }
+      body.dark-mode #linkedin-link:hover {
+        background-color: rgb(51 65 85 / 0.8) !important;
+      }
+      body.dark-mode #theme-toggle .icon-sun {
+        color: #fbbf24;
+      }
+      body.dark-mode #theme-toggle .icon-moon {
+        color: #cbd5e1;
+      }
+      #theme-toggle .icon-sun {
+        display: none;
+      }
+      #theme-toggle .icon-moon {
+        display: block;
+      }
+      body.dark-mode #theme-toggle .icon-sun {
+        display: block;
+      }
+      body.dark-mode #theme-toggle .icon-moon {
+        display: none;
+      }
+
+      /* Light mode â€” reference layout: mint gradient, sage header/footer strips, white cards (not .dark-mode) */
+      html:has(body.site-body:not(.dark-mode)) {
+        min-height: 100vh;
+      }
+
+      body.site-body:not(.dark-mode) {
+        min-height: 100vh;
+        background: linear-gradient(135deg, #ddf0da 0%, #ffffff 100%) !important;
+        color: #064e3b !important;
+      }
+
+      body.site-body:not(.dark-mode) .site-header,
+      body.site-body:not(.dark-mode) .site-footer {
+        background-color: #aed8ae !important;
+        border-color: rgba(6, 78, 59, 0.22) !important;
+        color: #064e3b !important;
+      }
+
+      body.site-body:not(.dark-mode) .site-header h1 {
+        color: #1e293b !important;
+      }
+
+      body.site-body:not(.dark-mode) .site-header .text-slate-600 {
+        color: #064e3b !important;
+      }
+
+      body.site-body:not(.dark-mode) .site-footer .text-slate-500 {
+        color: #064e3b !important;
+      }
+
+      body.site-body:not(.dark-mode) .header-toolbar button {
+        color: #064e3b;
+      }
+
+      body.site-body:not(.dark-mode) #theme-toggle .icon-moon {
+        color: #064e3b !important;
+      }
+
+      body.site-body:not(.dark-mode) #theme-toggle .icon-sun {
+        color: #d97706 !important;
+      }
+
+      body.site-body:not(.dark-mode) #linkedin-link {
+        color: #0a66c2 !important;
+      }
+
+      body.site-body:not(.dark-mode) #linkedin-link:hover {
+        background-color: rgba(255, 255, 255, 0.38) !important;
+      }
+
+      body.site-body:not(.dark-mode) .site-card {
+        background-color: #ffffff !important;
+        border-color: rgba(6, 78, 59, 0.08) !important;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05) !important;
+      }
+
+      body.site-body:not(.dark-mode) .site-card h2,
+      body.site-body:not(.dark-mode) .site-card .text-slate-900 {
+        color: #064e3b !important;
+      }
+
+      body.site-body:not(.dark-mode) .site-card label,
+      body.site-body:not(.dark-mode) .site-card .font-medium.text-slate-700,
+      body.site-body:not(.dark-mode) .site-card table thead th {
+        color: #064e3b !important;
+      }
+
+      body.site-body:not(.dark-mode) .site-card .text-slate-600,
+      body.site-body:not(.dark-mode) .site-card .text-slate-500 {
+        color: #064e3b !important;
+      }
+
+      body.site-body:not(.dark-mode) #food-search-input,
+      body.site-body:not(.dark-mode) #amount-input,
+      body.site-body:not(.dark-mode) #record-name-input {
+        background-color: #ffffff !important;
+        border-color: rgba(30, 41, 59, 0.14) !important;
+        color: #064e3b !important;
+      }
+
+      body.site-body:not(.dark-mode) #food-search-input:focus,
+      body.site-body:not(.dark-mode) #amount-input:focus,
+      body.site-body:not(.dark-mode) #record-name-input:focus {
+        background-color: #ffffff !important;
+        border-color: #059669 !important;
+        --tw-ring-color: rgb(5 150 105 / 0.25);
+      }
+
+      body.site-body:not(.dark-mode) #food-options-list {
+        background-color: #ffffff !important;
+        border-color: rgba(30, 41, 59, 0.12) !important;
+        box-shadow:
+          0 4px 6px -1px rgba(0, 0, 0, 0.05),
+          0 2px 4px -1px rgba(0, 0, 0, 0.03) !important;
+      }
+
+      body.site-body:not(.dark-mode) #food-options-list .text-slate-800,
+      body.site-body:not(.dark-mode) #food-options-list .text-slate-500 {
+        color: #064e3b !important;
+      }
+
+      body.site-body:not(.dark-mode) #entries-body td.text-slate-800 {
+        color: #064e3b !important;
+      }
+
+      body.site-body:not(.dark-mode) #entries-body td.text-slate-700 {
+        color: #064e3b !important;
+      }
+
+      body.site-body:not(.dark-mode) #entries-body td.text-emerald-800 {
+        color: #059669 !important;
+      }
+
+      body.site-body:not(.dark-mode) .overflow-x-auto.rounded-xl {
+        background-color: #ffffff !important;
+        border-color: rgba(6, 78, 59, 0.08) !important;
+      }
+
+      body.site-body:not(.dark-mode) table thead tr {
+        background-color: rgba(6, 78, 59, 0.04) !important;
+        border-color: rgba(6, 78, 59, 0.08) !important;
+      }
+
+      body.site-body:not(.dark-mode) table tbody tr {
+        border-color: rgba(6, 78, 59, 0.07) !important;
+      }
+
+      body.site-body:not(.dark-mode) #empty-hint {
+        background-color: rgba(6, 78, 59, 0.04) !important;
+        color: #064e3b !important;
+      }
+
+      body.site-body:not(.dark-mode) #pdf-message {
+        color: #064e3b !important;
+      }
+
+      body.site-body:not(.dark-mode) button[type='submit'] {
+        background-color: #059669 !important;
+        border: 2px solid #047857 !important;
+        --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+        box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000),
+          var(--tw-shadow);
+      }
+
+      body.site-body:not(.dark-mode) button[type='submit']:hover {
+        background-color: #047857 !important;
+        border-color: #065f46 !important;
+      }
+
+      body.site-body:not(.dark-mode) #pdf-button {
+        background-color: #e8f5e9 !important;
+        border-color: #059669 !important;
+        color: #059669 !important;
+      }
+
+      body.site-body:not(.dark-mode) #pdf-button:hover {
+        background-color: #d1fae5 !important;
+        border-color: #047857 !important;
+        color: #047857 !important;
+      }
+
+      body.site-body:not(.dark-mode) .header-toolbar button:hover {
+        background-color: rgba(255, 255, 255, 0.38) !important;
+        color: #064e3b;
+      }
+
+      body.site-body:not(.dark-mode) #food-search-clear:hover,
+      body.site-body:not(.dark-mode) #food-dropdown-toggle:hover {
+        background-color: rgba(6, 78, 59, 0.08) !important;
+        color: #064e3b !important;
+      }
+
+      body.site-body:not(.dark-mode) #total-row {
+        background: #059669 !important;
+      }
+
+      /* GÃ¼nlÃ¼k kalori hedefi â€” ilerleme Ã§ubuÄŸu (mint yeÅŸil; hedef aÅŸÄ±mÄ±nda turuncu / kÄ±rmÄ±zÄ±) */
+      .goal-progress-track {
+        background: rgba(6, 78, 59, 0.12);
+        box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.06);
+      }
+
+      .goal-progress-fill {
+        min-width: 0;
+        background: linear-gradient(90deg, #a7f3d0, #059669);
+        box-shadow: 0 1px 3px rgba(5, 150, 105, 0.35);
+      }
+
+      .goal-progress-fill--warn {
+        background: linear-gradient(90deg, #fdba74, #ea580c);
+        box-shadow: 0 1px 3px rgba(234, 88, 12, 0.4);
+      }
+
+      .goal-progress-fill--danger {
+        background: linear-gradient(90deg, #fca5a5, #dc2626);
+        box-shadow: 0 1px 3px rgba(220, 38, 38, 0.45);
+      }
+
+      body.dark-mode .daily-goal-panel {
+        background: rgb(30 41 59 / 0.9) !important;
+        border-color: rgb(71 85 105) !important;
+      }
+
+      body.dark-mode #daily-goal-heading {
+        color: #6ee7b7 !important;
+      }
+
+      body.dark-mode #daily-goal-ratio {
+        color: #94a3b8 !important;
+      }
+
+      body.dark-mode .goal-progress-track {
+        background: rgb(15 23 42 / 0.9);
+        box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.28);
+      }
+
+      body.site-body:not(.dark-mode) #daily-goal-input {
+        background-color: #ffffff !important;
+        border-color: rgba(30, 41, 59, 0.14) !important;
+        color: #064e3b !important;
+      }
+
+      body.site-body:not(.dark-mode) .daily-goal-panel {
+        border-color: rgba(6, 78, 59, 0.14) !important;
+      }
+
+      body.site-body:not(.dark-mode) #daily-goal-heading,
+      body.site-body:not(.dark-mode) #daily-goal-ratio {
+        color: #064e3b !important;
+      }
+
+      /* Ã–zel yiyecek paneli â€” kapalÄ±yken yer kaplamaz, aÃ§Ä±lÄ±ÅŸ animasyonu */
+      .custom-food-panel {
+        display: grid;
+        grid-template-rows: 0fr;
+        transition:
+          grid-template-rows 0.35s ease,
+          opacity 0.25s ease;
+        opacity: 0;
+        pointer-events: none;
+      }
+
+      .custom-food-panel.is-open {
+        grid-template-rows: 1fr;
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      .custom-food-panel-inner {
+        overflow: hidden;
+        min-height: 0;
+      }
+
+      body.dark-mode .custom-food-toggle {
+        color: #6ee7b7 !important;
+      }
+
+      body.dark-mode .custom-food-toggle:hover {
+        background-color: rgb(51 65 85 / 0.55) !important;
+        border-color: rgb(52 211 153 / 0.35) !important;
+      }
+
+      body.dark-mode .custom-food-panel-surface {
+        background-color: rgb(30 41 59 / 0.75) !important;
+        border-color: rgb(71 85 105) !important;
+      }
+
+      body.dark-mode #custom-food-name,
+      body.dark-mode #custom-food-kcal {
+        background-color: rgb(15 23 42 / 0.9) !important;
+        border-color: rgb(71 85 105) !important;
+        color: #f1f5f9 !important;
+      }
+
+      body.dark-mode #custom-food-name:focus,
+      body.dark-mode #custom-food-kcal:focus {
+        border-color: #34d399 !important;
+      }
+
+      body.dark-mode .custom-food-panel-surface label {
+        color: #e2e8f0 !important;
+      }
+
+      body.site-body:not(.dark-mode) .custom-food-toggle {
+        color: #047857 !important;
+      }
+
+      body.site-body:not(.dark-mode) .custom-food-toggle:hover {
+        background-color: rgba(167, 243, 208, 0.35) !important;
+      }
+
+      body.site-body:not(.dark-mode) #custom-food-name,
+      body.site-body:not(.dark-mode) #custom-food-kcal {
+        background-color: #ffffff !important;
+        border-color: rgba(30, 41, 59, 0.14) !important;
+        color: #064e3b !important;
+      }
+
+      /* BMI kartÄ± â€” inputlar diÄŸer kartlarla aynÄ± aydÄ±nlÄ±k/koyu davranÄ±ÅŸ */
+      body.dark-mode #bmi-height,
+      body.dark-mode #bmi-weight {
+        background-color: rgb(15 23 42 / 0.9) !important;
+        border-color: rgb(71 85 105) !important;
+        color: #f1f5f9 !important;
+      }
+
+      body.dark-mode #bmi-height:focus,
+      body.dark-mode #bmi-weight:focus {
+        border-color: #34d399 !important;
+      }
+
+      body.site-body:not(.dark-mode) #bmi-height,
+      body.site-body:not(.dark-mode) #bmi-weight {
+        background-color: #ffffff !important;
+        border-color: rgba(30, 41, 59, 0.14) !important;
+        color: #064e3b !important;
+      }
+
+      .bmi-result {
+        border-width: 1px;
+      }
+
+      .bmi-result--underweight {
+        color: #0369a1;
+        background: rgba(14, 165, 233, 0.12);
+        border-color: rgba(14, 165, 233, 0.35);
+      }
+
+      .bmi-result--normal {
+        color: #047857;
+        background: rgba(16, 185, 129, 0.12);
+        border-color: rgba(5, 150, 105, 0.4);
+      }
+
+      .bmi-result--overweight {
+        color: #c2410c;
+        background: rgba(251, 146, 60, 0.14);
+        border-color: rgba(234, 88, 12, 0.45);
+      }
+
+      .bmi-result--obese {
+        color: #b91c1c;
+        background: rgba(248, 113, 113, 0.14);
+        border-color: rgba(220, 38, 38, 0.45);
+      }
+
+      body.dark-mode .bmi-result--underweight {
+        color: #7dd3fc;
+        background: rgba(14, 165, 233, 0.14);
+        border-color: rgba(125, 211, 252, 0.35);
+      }
+
+      body.dark-mode .bmi-result--normal {
+        color: #6ee7b7;
+        background: rgba(16, 185, 129, 0.12);
+        border-color: rgba(52, 211, 153, 0.4);
+      }
+
+      body.dark-mode .bmi-result--overweight {
+        color: #fdba74;
+        background: rgba(251, 146, 60, 0.12);
+        border-color: rgba(251, 146, 60, 0.4);
+      }
+
+      body.dark-mode .bmi-result--obese {
+        color: #fca5a5;
+        background: rgba(248, 113, 113, 0.12);
+        border-color: rgba(248, 113, 113, 0.4);
+      }
+
+      /* Listeyi temizle â€” kiremit / kÄ±rmÄ±zÄ± ton, aydÄ±nlÄ±k + koyu mod */
+      .clear-list-btn {
+        border-width: 1px;
+        margin-bottom: 0.75rem;
+      }
+
+      body.site-body:not(.dark-mode) .clear-list-btn {
+        color: #9f1239 !important;
+        background-color: rgba(254, 226, 226, 0.65) !important;
+        border-color: rgba(225, 29, 72, 0.35) !important;
+        --tw-ring-color: rgb(225 29 72 / 0.35);
+      }
+
+      body.site-body:not(.dark-mode) .clear-list-btn:hover {
+        background-color: rgba(254, 202, 202, 0.85) !important;
+        border-color: rgba(190, 18, 60, 0.45) !important;
+      }
+
+      body.site-body:not(.dark-mode) .clear-list-btn:focus {
+        --tw-ring-offset-color: #ffffff;
+      }
+
+      body.dark-mode .clear-list-btn {
+        color: #fecdd3 !important;
+        background-color: rgba(127, 29, 29, 0.22) !important;
+        border-color: rgba(251, 113, 133, 0.28) !important;
+        --tw-ring-color: rgb(251 113 133 / 0.35);
+      }
+
+      body.dark-mode .clear-list-btn:hover {
+        background-color: rgba(153, 27, 27, 0.32) !important;
+        border-color: rgba(251, 113, 133, 0.42) !important;
+        color: #ffe4e6 !important;
+      }
+
+      body.dark-mode .clear-list-btn:focus {
+        --tw-ring-offset-color: rgb(15 23 42);
+      }
+
+      /* Günü kaydet / Kayıtlarım */
+      body.site-body:not(.dark-mode) #save-day-btn,
+      body.site-body:not(.dark-mode) #my-records-link {
+        background-color: #ffffff !important;
+        border-color: #059669 !important;
+        color: #047857 !important;
+      }
+
+      body.site-body:not(.dark-mode) #save-day-btn:hover,
+      body.site-body:not(.dark-mode) #my-records-link:hover {
+        background-color: #ecfdf5 !important;
+        border-color: #047857 !important;
+        color: #065f46 !important;
+      }
+
+      body.dark-mode #save-day-btn,
+      body.dark-mode #my-records-link {
+        background-color: rgb(15 23 42 / 0.65) !important;
+        border-color: rgb(52 211 153 / 0.38) !important;
+        color: #a7f3d0 !important;
+      }
+
+      body.dark-mode #save-day-btn:hover,
+      body.dark-mode #my-records-link:hover {
+        background-color: rgb(6 78 59 / 0.5) !important;
+        border-color: rgb(52 211 153 / 0.5) !important;
+        color: #d1fae5 !important;
+      }
+
+      /* Geçmiş sayfası — boş durum */
+      body.site-body:not(.dark-mode) #history-empty {
+        background-color: rgba(6, 78, 59, 0.06) !important;
+        color: #064e3b !important;
+        border-color: rgba(6, 78, 59, 0.12) !important;
+      }
+
+      body.dark-mode #history-empty {
+        background-color: rgb(51 65 85 / 0.4) !important;
+        color: #94a3b8 !important;
+        border-color: rgb(71 85 105) !important;
+      }
+
+      .history-card-accent {
+        border-left-width: 4px;
+        border-left-color: #059669;
+      }
+
+      body.dark-mode .history-card-accent {
+        border-left-color: #34d399;
+      }
+
+      body.dark-mode #history-list-root .history-card-accent .text-slate-900,
+      body.dark-mode #history-list-root .history-card-accent .text-slate-800 {
+        color: #f1f5f9 !important;
+      }
+
+      body.dark-mode #history-list-root .history-card-accent .text-emerald-700 {
+        color: #6ee7b7 !important;
+      }
+
+      body.dark-mode #history-list-root .history-card-accent .text-slate-600 {
+        color: #94a3b8 !important;
+      }
+
+      body.site-body:not(.dark-mode) #record-name-input::placeholder {
+        color: rgba(6, 78, 59, 0.45) !important;
+      }
+
+      body.dark-mode #record-name-input::placeholder {
+        color: rgb(148 163 184 / 0.75) !important;
+      }
+
+      body.site-body:not(.dark-mode) .history-card-date-sub {
+        color: rgba(6, 78, 59, 0.55) !important;
+      }
+
+      body.dark-mode .history-card-date-sub {
+        color: rgb(148 163 184 / 0.85) !important;
+      }
+
+      /* Geçmiş — tümünü sil */
+      body.site-body:not(.dark-mode) .history-clear-all-btn {
+        color: #9f1239 !important;
+        background-color: rgba(254, 242, 242, 0.85) !important;
+        border-color: rgba(225, 29, 72, 0.35) !important;
+      }
+
+      body.site-body:not(.dark-mode) .history-clear-all-btn:hover {
+        background-color: rgba(254, 226, 226, 0.95) !important;
+        border-color: rgba(190, 18, 60, 0.45) !important;
+        color: #881337 !important;
+      }
+
+      body.dark-mode .history-clear-all-btn {
+        color: #fecdd3 !important;
+        background-color: rgba(127, 29, 29, 0.28) !important;
+        border-color: rgba(251, 113, 133, 0.35) !important;
+      }
+
+      body.dark-mode .history-clear-all-btn:hover {
+        background-color: rgba(153, 27, 27, 0.38) !important;
+        border-color: rgba(251, 113, 133, 0.45) !important;
+        color: #ffe4e6 !important;
+      }
+
+      body.dark-mode .history-clear-all-btn:focus {
+        --tw-ring-offset-color: rgb(15 23 42);
+      }
+
+      /* Geçmiş kartı — tek kayıt sil */
+      body.site-body:not(.dark-mode) .history-record-delete-btn {
+        color: #94a3b8 !important;
+        background-color: transparent !important;
+      }
+
+      body.site-body:not(.dark-mode) .history-record-delete-btn:hover {
+        color: #dc2626 !important;
+        background-color: rgba(254, 226, 226, 0.75) !important;
+      }
+
+      body.dark-mode .history-record-delete-btn {
+        color: #94a3b8 !important;
+        background-color: transparent !important;
+      }
+
+      body.dark-mode .history-record-delete-btn:hover {
+        color: #fca5a5 !important;
+        background-color: rgba(127, 29, 29, 0.35) !important;
+      }
+
+      body.dark-mode .history-record-delete-btn:focus {
+        --tw-ring-offset-color: rgb(15 23 42);
+      }
+
+      /* Geçmiş kartı — kaydedilen yiyecek detayları */
+      .history-foods-detail {
+        margin-top: 1rem;
+        padding-top: 1rem;
+        border-top-width: 1px;
+        border-top-style: solid;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+
+      body.site-body:not(.dark-mode) .history-foods-detail {
+        border-top-color: rgba(6, 78, 59, 0.12) !important;
+      }
+
+      body.dark-mode .history-foods-detail {
+        border-top-color: rgb(71 85 105 / 0.85) !important;
+      }
+
+      .history-food-item {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 0.5rem 0.75rem;
+        font-size: 0.8125rem;
+        line-height: 1.35;
+      }
+
+      body.site-body:not(.dark-mode) .history-food-item-name,
+      body.site-body:not(.dark-mode) .history-food-item-amount,
+      body.site-body:not(.dark-mode) .history-food-item-kcal {
+        color: rgba(6, 78, 59, 0.72) !important;
+      }
+
+      body.site-body:not(.dark-mode) .history-food-item-kcal {
+        color: rgba(5, 120, 85, 0.88) !important;
+        font-weight: 600;
+      }
+
+      body.dark-mode .history-food-item-name,
+      body.dark-mode .history-food-item-amount {
+        color: rgb(148 163 184 / 0.92) !important;
+      }
+
+      body.dark-mode .history-food-item-kcal {
+        color: rgb(110 231 183 / 0.9) !important;
+        font-weight: 600;
+      }
+
+      .history-food-item-name {
+        min-width: 0;
+        flex: 1 1 8rem;
+        font-weight: 500;
+      }
+
+      .history-food-item-amount {
+        flex: 0 0 auto;
+        font-variant-numeric: tabular-nums;
+        text-align: right;
+      }
+
+      .history-food-item-kcal {
+        flex: 0 0 auto;
+        font-variant-numeric: tabular-nums;
+        text-align: right;
+      }
+
+      /* Sesli arama — mikrofon (nane yeşili + dinleme vurgusu) */
+      @keyframes voice-search-pulse {
+        0%,
+        100% {
+          box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.45);
+        }
+        50% {
+          box-shadow: 0 0 0 6px rgba(16, 185, 129, 0.12);
+        }
+      }
+
+      body.site-body:not(.dark-mode) .voice-search-btn {
+        color: #047857 !important;
+        background-color: rgba(236, 253, 245, 0.65);
+        border: 1px solid rgba(5, 150, 105, 0.22);
+      }
+
+      body.site-body:not(.dark-mode) .voice-search-btn:hover {
+        background-color: rgba(209, 250, 229, 0.95) !important;
+        border-color: rgba(5, 150, 105, 0.35);
+        color: #065f46 !important;
+      }
+
+      body.site-body:not(.dark-mode) .voice-search-btn.voice-search-btn--listening {
+        color: #b91c1c !important;
+        background-color: rgba(254, 226, 226, 0.85) !important;
+        border-color: rgba(220, 38, 38, 0.35);
+        animation: voice-search-pulse 1.25s ease-in-out infinite;
+      }
+
+      body.dark-mode .voice-search-btn {
+        color: #6ee7b7 !important;
+        background-color: rgb(6 78 59 / 0.35);
+        border: 1px solid rgb(52 211 153 / 0.28);
+      }
+
+      body.dark-mode .voice-search-btn:hover {
+        background-color: rgb(6 78 59 / 0.55) !important;
+        border-color: rgb(52 211 153 / 0.45);
+        color: #d1fae5 !important;
+      }
+
+      body.dark-mode .voice-search-btn.voice-search-btn--listening {
+        color: #fecaca !important;
+        background-color: rgb(127 29 29 / 0.45) !important;
+        border-color: rgb(248 113 113 / 0.45);
+        animation: voice-search-pulse 1.25s ease-in-out infinite;
+      }
+
+      body.dark-mode .voice-search-btn:focus {
+        --tw-ring-offset-color: rgb(15 23 42);
+      }
